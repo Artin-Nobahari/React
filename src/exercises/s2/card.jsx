@@ -1,37 +1,40 @@
-import data from "./data";
+import { useState } from "react";
 
-export default function Store({image, title, description, price}) {
-    return (
-        // card
-        <div className="flex flex-col gap-4 p-4 rounded-4xl bg-theme-500 hover:bg-theme-600 border border-theme-400 transition">
+export default function Card({ image, title, description, price }) {
 
-            {/* image */}
-            <div className="flex items-center justify-center">
-                <img src={image} alt={title} />
-            </div>
+    function add() {
 
-            {/* title */}
-            <div className="flex items-center justify-center">
-                <h2 className="text-brand">{title}</h2>
-            </div>
+    }
 
-            {/* description */}
-            <div className="flex items-center justify-center">
-                <p>{description}</p>
-            </div>
+  return (
+    // card
+    <div className="flex flex-col gap-4 p-4 rounded-4xl bg-theme-500 hover:bg-theme-600 border border-theme-400 transition">
+      {/* image */}
+      <div className="flex items-center justify-center h-80">
+        <img src={image} alt={title} className="object-cover size-full rounded-4xl"/>
+      </div>
 
-            {/* price */}
-            <div className="flex items-center justify-center">
-                <p>{price}</p>
-            </div>
+      {/* title */}
+      <div className="flex items-center justify-center">
+        <h2 className="text-brand">{title}</h2>
+      </div>
 
-            {/* price */}
-            <div className="flex items-center justify-center">
-                <button type="button" className="btn-primary">
-                    add
-                </button>
-            </div>
+      {/* description */}
+      <div className="flex items-center justify-center">
+        <p>{description}</p>
+      </div>
 
-        </div>
-    )
+      {/* price */}
+      <div className="flex items-center justify-center text-green-500 text-xl font-medium">
+        <span>{price}T</span>
+      </div>
+
+      {/* price */}
+      <div className="flex flex-col">
+        <button type="button" className="btn-primary" onClick={add}>
+          add
+        </button>
+      </div>
+    </div>
+  );
 }

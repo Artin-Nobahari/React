@@ -1,38 +1,38 @@
-import img1 from "./images/1.jpg";
-import img2 from "./images/2.jpg";
-import img3 from "./images/3.jpg";
-import img4 from "./images/4.jpg";
+import food1 from "./images/food/food-1.jpg";
+import food2 from "./images/food/food-2.jpg";
+import food3 from "./images/food/food-3.jpg";
+import food4 from "./images/food/food-4.jpg";
 
 export default [
   {
-    image: img1,
+    image: food1,
     title: "item 1",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, tempora totam explicabo aut, dignissimos reiciendis facilis, voluptate magni voluptates voluptatem quia illum enim quaerat? Incidunt quae magni iure eveniet reprehenderit.",
-    price: 200_000,
+    price: 600_000,
   },
 
   {
-    image: img2,
+    image: food2,
     title: "item 2",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, tempora totam explicabo aut, dignissimos reiciendis facilis, voluptate magni voluptates voluptatem quia illum enim quaerat? Incidunt quae magni iure eveniet reprehenderit.",
-    price: 200_000,
+    price: 800_000,
   },
 
   {
-    image: img3,
+    image: food3,
     title: "item 3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, tempora totam explicabo aut, dignissimos reiciendis facilis, voluptate magni voluptates voluptatem quia illum enim quaerat? Incidunt quae magni iure eveniet reprehenderit.",
-    price: 200_000,
+    price: 1_000_000,
   },
 
   {
-    image: img4,
+    image: food4,
     title: "item 4",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, tempora totam explicabo aut, dignissimos reiciendis facilis, voluptate magni voluptates voluptatem quia illum enim quaerat? Incidunt quae magni iure eveniet reprehenderit.",
-    price: 200_000,
+    price: 900_000,
   },
 ];

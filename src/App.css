@@ -8,7 +8,7 @@
   }
 
   body {
-    @apply p-8;
+    @apply p-8 min-h-screen;
   }
 
   h1 {
@@ -17,6 +17,10 @@
 
   p {
     @apply text-theme-300 first-letter:capitalize;
+  }
+
+  input {
+    @apply p-4 rounded-4xl h-10 border border-theme-500 bg-theme-600 hover:border-primary-500 focus:ring-4 focus:ring-primary-500 transition;
   }
 
   button {
@@ -94,7 +98,7 @@
 
 @layer components {
   .btn-primary {
-    @apply px-4 py-4 rounded-full border border-primary-400 bg-primary-500 hover:bg-primary-600 transition active:scale-95 font-semibold capitalize shadow-md;
+    @apply px-4 py-3 rounded-full border border-primary-400 bg-primary-500 hover:bg-primary-600 transition active:scale-95 font-semibold capitalize shadow-md;
   }
 
   .text-brand {
