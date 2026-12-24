@@ -3,7 +3,7 @@ import { useState } from "react";
 export default function Card({ image, title, description, price }) {
 
     function add() {
-
+      
     }
 
   return (

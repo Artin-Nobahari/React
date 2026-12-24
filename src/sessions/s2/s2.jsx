@@ -5,6 +5,7 @@ export default function S2() {
   return (
     <>
       <Counter />
+      <br />
       <BtnChanger />
     </>
   );

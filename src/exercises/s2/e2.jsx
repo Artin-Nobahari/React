@@ -13,9 +13,12 @@ export default function E2() {
 
   return (
     <>
-      <div className="h-screen">
+      <div className="h-100">
         <Slider images={images} />
       </div>
+
+      <br />
+      
       <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {data.map((elem, i) => {
           return <Card {...elem} key={i} />;

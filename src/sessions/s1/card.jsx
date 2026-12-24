@@ -1,14 +1,16 @@
-function Card({image, title, description}) {
+import react from "../../assets/react.svg";
+
+export default function Card() {
   return (
     <>
       <div className="flex flex-col gap-4 p-4 rounded-4xl border border-primary-600 bg-theme-800 transition shadow-2xl hover:scale-104">
         <div className="flex items-center justify-center">
-          <img src={image} alt={title} className="size-20"/>
+          <img src={react} alt="" className="size-20"/>
         </div>
 
-        <h1 className="text-center">{title}</h1>
+        <h1 className="text-center">Rect</h1>
 
-        <p>{description}</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat aperiam esse praesentium dolores repellat adipisci incidunt iure magni rem quidem? Distinctio animi facilis rerum tempore sunt aliquam totam rem maxime?</p>
 
         <button
           type="button"
@@ -20,5 +22,3 @@ function Card({image, title, description}) {
     </>
   );
 }
-
-export default Card;

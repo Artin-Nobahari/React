@@ -98,7 +98,7 @@
 
 @layer components {
   .btn-primary {
-    @apply px-4 py-3 rounded-full border border-primary-400 bg-primary-500 hover:bg-primary-600 transition active:scale-95 font-semibold capitalize shadow-md;
+    @apply px-4 py-2 rounded-full border border-primary-400 bg-primary-500 hover:bg-primary-600 transition active:scale-95 font-semibold capitalize shadow-md;
   }
 
   .text-brand {

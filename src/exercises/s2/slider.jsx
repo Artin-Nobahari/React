@@ -19,8 +19,12 @@ export default function Slider({ images }) {
     }
   }
 
+  function goTo(index) {
+    setIndex(index);
+  }
+
   return (
-    <div className="size-full overflow-hidden relative">
+    <div className="size-full rounded-4xl overflow-hidden relative">
       {/* images */}
       <div
         className="size-full flex transition-transform duration-500"
@@ -31,7 +35,7 @@ export default function Slider({ images }) {
             key={i}
             src={img}
             alt=""
-            className="w-full h-full shrink-0 rounded-4xl object-cover"
+            className="size-full shrink-0 object-cover"
           />
         ))}
       </div>
@@ -40,6 +44,23 @@ export default function Slider({ images }) {
         <button type="button" className="btn-primary" onClick={back}>
           back
         </button>
+
+        <div className="flex gap-1">
+          {images.map((elem, i) => {
+            return (
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={() => {
+                  goTo(i);
+                }}
+              >
+                {i + 1}
+              </button>
+            );
+          })}
+        </div>
+
         <button type="button" className="btn-primary" onClick={next}>
           next
         </button>

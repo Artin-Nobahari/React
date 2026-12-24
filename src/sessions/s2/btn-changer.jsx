@@ -17,7 +17,7 @@ export default function BtnChanger() {
         });
       }}
       type="button"
-      className="p-4 rounded-full border border-primary-600 bg-primary-500 hover:bg-primary-600 transition active:scale-95 capitalize font-semibold"
+      className="px-4 py-2 w-full rounded-full border border-primary-600 bg-primary-500 hover:bg-primary-600 transition active:scale-95 capitalize font-semibold"
     >
       {text}
     </button>
